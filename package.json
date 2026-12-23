@@ -1,0 +1,25 @@
+{
+  "name": "accessibility-testing-class",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Accessibility testing practice class: WCAG 2.2, keyboard, screen readers and axe with Playwright and TypeScript",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@guidepup/virtual-screen-reader": "^0.33.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "axe-core": "^4.14.1",
+    "eslint": "^9.39.5",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "typescript": "^7.1.2"
+  },
+  "scripts": {
+    "app": "node app/server.mjs",
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint examples/react",
+    "docs": "node scripts/build-docs.mjs"
+  },
+  "license": "MIT"
+}

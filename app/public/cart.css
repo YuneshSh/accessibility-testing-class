@@ -1,0 +1,10 @@
+/* The cart dialog, shared by every page. */
+.cart{border:0;border-radius:16px;padding:26px 28px;width:min(440px,calc(100vw - 32px));color:#1c2a22;background:#fff;box-shadow:0 18px 60px rgba(0,0,0,.35);font-size:17px}
+.cart::backdrop{background:rgba(10,25,16,.55)}
+div.cart{position:fixed;left:50%;top:120px;transform:translateX(-50%);z-index:20} div.cart[hidden]{display:none}
+.cart h2{margin:0 0 14px;font-size:26px} .cart ul{list-style:none;margin:0 0 14px;padding:0}
+.cart li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #d5ddd8} .cart li span{margin-right:auto}
+.cart .remove{width:40px;height:40px;border:1.5px solid #14532d;border-radius:8px;background:#fff;color:#14532d;cursor:pointer;display:grid;place-items:center}
+.cart .row{display:flex;gap:12px;align-items:center;margin-top:18px;flex-wrap:wrap}
+.cart a,.cart .close{border-radius:9px;padding:12px 20px;font:700 17px 'Liberation Sans',Arial,sans-serif;cursor:pointer;text-decoration:none}
+.cart a{background:#14532d;color:#fff} .cart .close{background:#fff;color:#14532d;border:1.5px solid #14532d}

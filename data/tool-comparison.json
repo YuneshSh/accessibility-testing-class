@@ -1,0 +1,11 @@
+{
+  "page": "/products/1?bug=all",
+  "measured": "2026-12-23",
+  "planted": ["no-alt", "low-contrast", "no-label", "no-name", "no-lang", "div-button", "bad-alt", "no-focus", "silent-toast", "colour-only"],
+  "tools": [
+    { "tool": "axe-core 4.14.1", "found": ["no-alt", "low-contrast", "no-label", "no-name", "no-lang"] },
+    { "tool": "Lighthouse 13.9.1", "found": ["no-alt", "low-contrast", "no-label", "no-name", "no-lang"], "score": 67 },
+    { "tool": "Pa11y 10.0.0 (HTML_CodeSniffer)", "found": ["no-alt", "low-contrast", "no-label", "no-name", "no-lang"], "extra": "The form has no submit button" }
+  ],
+  "otherFiveOnly": { "page": "/products/1?bug=div-button,bad-alt,no-focus,silent-toast,colour-only", "lighthouseScore": 100 }
+}
